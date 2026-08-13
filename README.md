@@ -4,6 +4,9 @@ A real-time, client-side security environment built to detect, inspect, and sani
 
 Designed as a proactive defense mechanism, this tool simulates a Security Operations Center (SOC) dashboard. It acts as an interactive control matrix to enforce AI safety policies and governance *before* payloads reach external language models.
 
+<img width="1371" height="979" alt="Screenshot 2026-08-13 130719" src="https://github.com/user-attachments/assets/4ee8925a-268e-44c1-a802-f38efe720c7b" />
+
+
 ---
 
 ## 🎯 Project Goals
